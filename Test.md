@@ -45,3 +45,15 @@
 * B. It forces all processing architectures to execute strictly within client-side web browser windows
 * C. It requires manual developer code deployments for each distinct sentence transformation step
 * D. The system processes strings through hardcoded conditional statement parameters without intermediate state evaluation
+
+## 9. Why is the 'Human in the Loop' (HITL) architecture highly critical for AI-driven code generation tools within continuous integration pipelines ?
+* A. LLMs lack the mathematical capacity to construct standard syntax functions without manual compilation support
+* B. It prevents the AI model from encountering database deprecation out-of-memory errors during its training phase
+* **C. LLMs can introduce subtle semantic bugs, logical vulnerabilities, or licensing risks that pass automated tests but compromise systems**
+* D. Automated code engines refuse to commit files unless a physical human signature token is appended to the binary code
+
+## 10. When designing a prompt using Few-Shot learning, how should the input examples be structured for maximum inference fidelity ?
+* A. Use text strings that only contain negative warnings about what output formats are banned
+* B. Vary the target structure drastically between every single example to test the model's adaptivity
+* **C. Provide diverse, high-quality, and correctly formatted pairs that accurately mirror the expected input-output schema**
+* D. Include over one hundred unformatted text walls with randomly scattered target keys
