@@ -13,5 +13,11 @@
 ## 3. Which prompting technique is best suited to prevent cascading reasoning errors when asking an LLM to debug a multi-layered software architecture problem ?
 * **A. Chain of Thought (CoT) prompting**
 * B. Iterative temperature scaling cycles
-* C. A dynamic negative system prompt block.
-* D. Zero-Shot instruction wrapping.
+* C. A dynamic negative system prompt block
+* D. Zero-Shot instruction wrapping
+
+## 4. What occurs when text inputs exceed the designated context window size of a Large Language Model ?
+* **A. The earliest tokens are truncated or ignored, causing the model to lose track of early context**
+* B. The context window shifts all computations to an internal classical relational database structure
+* C. The model automatically fires an parallel fine-tuning sub-process to scale its context layers
+* D. The API translates the excess payload into an encrypted binary embedding vector file
