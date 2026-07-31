@@ -3,3 +3,4 @@
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
 * [Best practices for prompt engineering with the OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
 * [Claude :: Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+* [Claude prompt library](https://code.claude.com/docs/en/prompt-library)
