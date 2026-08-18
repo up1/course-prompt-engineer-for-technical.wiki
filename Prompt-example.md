@@ -20,3 +20,62 @@ Do not use external authentication middleware frameworks like Passport; write th
 Provide the code in a single copy-pasteable Markdown block. 
 Use short inline comments to explain key security choices.
 ```
+
+## Workshop with good techniques
+
+
+### 1. Zero-Shot Coding (Simple, Standard Tasks)
+* When to use
+  * For standard, common functions where you do not need a custom design or strict boilerplate structure
+```
+Write a Python function to validate if a string is a valid email address
+```
+### 2. Few-Shot Coding (Specific Formats or Frameworks)
+* When to use
+  * When you need the AI to match your exact repository architecture, dependency injection style, or variable naming conventions
+```
+You are an expert backend engineer. Write API endpoints using FastAPI. 
+
+Example 1: Get user by ID
+Code:
+@app.get("/users/{user_id}", response_model=UserResponse)
+def read_user(user_id: int, db: Session = Depends(get_db)):
+    return db.query(User).filter(User.id == user_id).first()
+
+Example 2: Delete item
+Code:
+@app.delete("/items/{item_id}")
+def delete_item(item_id: int, db: Session = Depends(get_db)):
+    db.query(Item).filter(Item.id == item_id).delete()
+    db.commit()
+    return {"status": "success"}
+
+Task: Write an endpoint to update a product's price.
+Code:
+
+```
+
+Testing
+```
+Generate Pytest unit tests matching our team's mock style.
+
+Example 1: Testing external payment gateway
+Code:
+def test_charge_success(mocker):
+    mock_stripe = mocker.patch("app.gateways.stripe.charge", return_value={"status": "paid"})
+    result = process_payment(100)
+    assert result == "Success"
+    mock_stripe.assert_called_once_with(100)
+
+Task: Write a test for a function called `fetch_weather_data(city)` which calls an external Weather API. Mock the API response.
+Code:
+```
+
+### 3. Chain-of-Thought Coding (Algorithms & Complex Logic)
+* Only for Standard LLM , not for Thinking model
+
+```
+Write a Python function that finds the longest palindromic substring in a given string. 
+Explain your approach step-by-step before writing the code
+```
+
