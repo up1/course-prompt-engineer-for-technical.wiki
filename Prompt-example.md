@@ -1,4 +1,11 @@
-## Coding with RCCF framework
+### Bad prompt
+```
+I need a super secure login system that works well, looks good, and connects to a database. 
+Make it professional and use modern tools.
+```
+
+
+## Better with RCCF framework
 ```
 You are a senior full-stack developer obsessed with security best practices. 
 
