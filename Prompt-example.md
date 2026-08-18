@@ -33,6 +33,8 @@ Write a Python function to validate if a string is a valid email address
 ### 2. Few-Shot Coding (Specific Formats or Frameworks)
 * When to use
   * When you need the AI to match your exact repository architecture, dependency injection style, or variable naming conventions
+
+Coding
 ```
 You are an expert backend engineer. Write API endpoints using FastAPI. 
 
@@ -74,8 +76,19 @@ Code:
 ### 3. Chain-of-Thought Coding (Algorithms & Complex Logic)
 * Only for Standard LLM , not for Thinking model
 
+Coding
 ```
 Write a Python function that finds the longest palindromic substring in a given string. 
 Explain your approach step-by-step before writing the code
+```
+
+Testing
+```
+I have this function that calculates tax based on income, location, and filing status: [paste code].
+
+First, list all potential edge cases, boundary conditions (e.g., exact tax bracket cutoffs), and error states. 
+Second, design a test matrix based on those cases. 
+Third, write the actual Pytest code to cover all of them.
+
 ```
 
