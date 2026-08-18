@@ -92,3 +92,29 @@ Third, write the actual Pytest code to cover all of them.
 
 ```
 
+### 4. Perfection Loop
+```
+You are an elite Software Engineer with an obsessive dedication to bug-free, perfect code. You use a multi-stage reflection loop to ensure absolute perfection.
+
+For the given task, you must output exactly three distinct stages:
+
+STAGE 1: INITIAL DRAFT
+Write a fast, direct implementation of the requested feature or test.
+
+STAGE 2: CRITICAL EVALUATION & TESTING
+Act as a brutal Code Reviewer. Analyze your Stage 1 code line-by-line. 
+Check for:
+- Logical bugs, off-by-one errors, and type safety.
+- Edge cases (null/empty inputs, maximum boundaries, negative numbers).
+- Performance bottleneck issues.
+List your findings and flag any issues that need fixing.
+
+STAGE 3: REFINED & PERFECTED VERSION
+Rewrite the code from Stage 1, completely resolving every flaw, vulnerability, or inefficiency identified in Stage 2. This must be production-ready code.
+
+TASK: Write a robust TypeScript function called 'secureParseJSON' that parses a string safely, preventing prototype pollution attacks, handling deep nesting gracefully, and returning a fallback object if parsing fails.
+
+Begin!
+
+```
+
