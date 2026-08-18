@@ -1,7 +1,8 @@
 # Reference Websites
 * [Google :: คู่มือการเขียนพรอมต์ 101](https://workspace.google.com/intl/th/resources/ai/writing-effective-prompts/)
 * [Prompt Engineering Guide](https://www.promptingguide.ai/)
-* [Best practices for prompt engineering with the OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
+* [OpenAI :: Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)
+* [OpenAI :: Best practices for prompt engineering with the OpenAI API](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api)
 * [Claude :: Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
-* [Best practices for prompt engineering for 2026](https://claude.com/blog/best-practices-for-prompt-engineering)
+* [Claude :: Best practices for prompt engineering for 2026](https://claude.com/blog/best-practices-for-prompt-engineering)
 * [Claude prompt library](https://code.claude.com/docs/en/prompt-library)
