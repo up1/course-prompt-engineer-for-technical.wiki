@@ -118,3 +118,27 @@ Begin!
 
 ```
 
+## Task :: Open Ticket from incident
+```
+Task: Analyze the support ticket below. Extract or generate the Incident Name, a short Description, the correct Assignee team, and the correct SLA time.
+
+Example 1:
+Input: "The main login page is throwing a 504 Gateway Timeout error for all users trying to sign in right now."
+Output:
+- Incident Name: Main Login Page 504 Timeout
+- Description: Users cannot sign in because the login page shows a 504 Gateway Timeout error.
+- Assignee: DevOps / Infrastructure
+- SLA: 1 Hour (Critical)
+
+Example 2:
+Input: "User John Doe forgot his password and cannot reset it through the self-service portal."
+Output:
+- Incident Name: Password Reset Failure for John Doe
+- Description: User John Doe needs a manual password reset as the self-service portal is failing.
+- Assignee: IT Service Desk
+- SLA: 8 Hours (Low)
+
+Start analyzing the following support ticket
+
+```
+
