@@ -142,3 +142,39 @@ Start analyzing the following support ticket
 
 ```
 
+Update with JSON format
+```
+Task: Analyze the support ticket below. Extract or generate the Incident Name, a short Description, the correct Assignee team, and the correct SLA time.
+
+Example 1:
+Input: "The main login page is throwing a 504 Gateway Timeout error for all users trying to sign in right now."
+Output:
+- Incident Name: Main Login Page 504 Timeout
+- Description: Users cannot sign in because the login page shows a 504 Gateway Timeout error.
+- Assignee: DevOps / Infrastructure
+- SLA: 1 Hour (Critical)
+
+Example 2:
+Input: "User John Doe forgot his password and cannot reset it through the self-service portal."
+Output:
+- Incident Name: Password Reset Failure for John Doe
+- Description: User John Doe needs a manual password reset as the self-service portal is failing.
+- Assignee: IT Service Desk
+- SLA: 8 Hours (Low)
+
+Format of output:
+- Not show additional text or explanations or emojis
+- JSON format
+```json
+{
+  "Incident Name": "RAG Classic Phase 1 Demonstration Issue",
+  "Description": "The demonstration for Phase 1 of the RAG classic is not functioning as expected, with issues in the query endpoint and related configurations.",
+  "Assignee": "Development Team",
+  "SLA": "4 Hours (High)"
+}
+```
+
+Start analyzing the following support ticket
+
+```
+
